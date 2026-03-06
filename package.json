@@ -1,0 +1,27 @@
+{
+  "name": "pdf-to-web-converter",
+  "version": "1.0.0",
+  "description": "Local-first PDF to web page converter with OCR fallback",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.94",
+    "express": "^4.21.2",
+    "multer": "^2.1.1",
+    "pdfjs-dist": "^5.5.207",
+    "tesseract.js": "^5.1.1",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.0",
+    "vitest": "^4.0.18"
+  }
+}

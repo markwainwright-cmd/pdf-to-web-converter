@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF to Web Converter</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <h1>PDF to Web Converter</h1>
+        <p>Upload a PDF and generate a readable web page with OCR fallback for scanned pages.</p>
+      </section>
+
+      <section class="panel">
+        <form id="convert-form">
+          <label for="pdf-file">PDF file</label>
+          <input id="pdf-file" name="file" type="file" accept="application/pdf,.pdf" required />
+          <button id="submit-btn" type="submit">Convert PDF</button>
+        </form>
+        <div id="status" class="status" role="status" aria-live="polite">Idle</div>
+        <div id="result" class="result hidden">
+          <a id="output-link" href="#" target="_blank" rel="noopener noreferrer">Open converted HTML</a>
+          <pre id="result-json"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
